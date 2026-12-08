@@ -2,11 +2,12 @@
 // Bu kod, for döngüsüyle i değerini 2'den 20'ye kadar ikişer ikişer artırır (i += 2).
 // 2, 4, 6 ... 20 sayılarını alt alta ekrana yazar.
 
-// ck0370 — for ile adım belirleme: i += 2
+// ck0263 — for ile adım belirleme: i += 2
 // NASIL: Yeni bir Console Application aç, aşağıdakini Main() içine yapıştır.
-// Ne öğreneceğiz: for döngüsünün adım kısmı her zaman 1 artırmak (i++) zorunda değil —
-//                  `i += 2` (i = i + 2 ile aynı anlama gelir) yazılırsa sayaç 2'şer 2'şer
-//                  artar.
+// Ne öğreneceğiz: for döngüsünün adım kısmı her zaman 1 artırmak (i++) zorunda değil.
+//                  i = i + 2 yazılırsa sayaç 2'şer 2'şer artar. Bunun da kısa yazımı var:
+//                  `i += 2` — i++ nasıl i = i + 1'in kısaltmasıysa, i += 2 de
+//                  i = i + 2'nin kısaltmasıdır.
 
 // --- KAVRAM ---
 int i;

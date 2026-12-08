@@ -6,7 +6,7 @@
 // NASIL: Yeni bir Console Application aç, aşağıdakini Main() içine yapıştır.
 // Ne öğreneceğiz: ck0430'un varyantı — bu kez tek sayılar isteniyor. s1 çiftse `s1++` ile
 //                  bir sonraki (tek) sayıya kaydırılıyor, sonra döngü 2'şer 2'şer ilerliyor
-//                  (ck0370'teki i+=2 gibi) — böylece hep tek sayılarda kalınıyor.
+//                  (ck0263'teki i+=2 gibi) — böylece hep tek sayılarda kalınıyor.
 
 // --- KAVRAM ---
 int s1, s2;

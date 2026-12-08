@@ -3,11 +3,10 @@
 // Doğru giriş (ogrenci / kalfa123) olursa "Hoşgeldiniz" yazıp break ile çıkar. 3 hak da biterse
 // "Hesap bloke oldu!" yazar.
 
-// ck0260 — for döngüsüne giriş: sınırlı deneme hakkı
+// ck0269 — for ile sınırlı deneme hakkı: break
 // NASIL: Yeni bir Console Application aç, aşağıdakini Main() içine yapıştır.
-// Ne öğreneceğiz: for döngüsü — parantez içinde üç parça var: başlangıç (bir kere
-//                  çalışır), koşul (her turun başında sınanır, yanlışsa döngü biter),
-//                  adım (her turun sonunda çalışır). Burada "hak" 3'ten başlayıp her
+// Ne öğreneceğiz: break. for'un üç parçasını (başlangıç, koşul, adım) ck0260'tan beri
+//                  biliyorsun; burada "hak" ck0264'teki geri sayım gibi 3'ten başlayıp her
 //                  turda 1 azalıyor, 0'a inince döngü kendiliğinden bitiyor. break ise
 //                  koşul hâlâ doğruyken bile döngüyü hemen durdurur — doğru giriş
 //                  yapıldığında kalan hakları harcamaya gerek yok.

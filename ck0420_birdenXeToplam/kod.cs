@@ -6,7 +6,7 @@
 // NASIL: Yeni bir Console Application aç, aşağıdakini Main() içine yapıştır.
 // Ne öğreneceğiz: pekiştirme — ck0390'daki çarpımsal biriktiriciye benzer ama burada
 //                  toplama biriktiricisi (ck0350 gibi) kullanılıyor, sınır kullanıcıdan
-//                  okunuyor (ck0410'daki gibi dinamik).
+//                  okunuyor (ck0266'daki gibi dinamik).
 
 // --- KAVRAM ---
 Console.Write("1'den kaça kadar toplanacak ? : ");

@@ -4,7 +4,7 @@
 
 // ck0535 — while döngüsüne giriş
 // NASIL: Yeni bir Console Application aç, aşağıdakini Main() içine yapıştır.
-// Ne öğreneceğiz: ck0260'taki for döngüsü belli sayıda dönüyordu. while, şart doğru
+// Ne öğreneceğiz: ck0269'daki for döngüsü belli sayıda dönüyordu. while, şart doğru
 //                  olduğu SÜRECE döner — kaç tur süreceği baştan belli değil, kullanıcı
 //                  'q' yazana kadar devam eder.
 

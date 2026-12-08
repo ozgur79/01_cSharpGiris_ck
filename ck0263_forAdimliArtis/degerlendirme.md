@@ -1,4 +1,4 @@
-# Değerlendirme — ck0370
+# Değerlendirme — ck0263
 
 1. `i += 2` ne anlama gelir, `i++` ile aynı şey mi?
    (Özgür için: `i += 2`, `i = i + 2` demektir — her turda 2 artırır. `i++` ise `i = i + 1`

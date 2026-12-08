@@ -5,7 +5,7 @@
 // ck0499 — Azalan sayaçla ters üçgen
 // NASIL: Yeni bir Console Application aç, aşağıdakini Main() içine yapıştır.
 // Ne öğreneceğiz: ck0490'da k artarak üçgeni büyütüyordu. Burada k azalarak (k--) başlıyor
-//                  — ck0260'taki azalan sayaç deseniyle aynı teknik, bu kez yıldız sayısını
+//                  — ck0264'teki azalan sayaç deseniyle aynı teknik, bu kez yıldız sayısını
 //                  küçültmek için kullanılıyor. Ünite 04'ü burada kapatıyoruz.
 
 // --- KAVRAM ---

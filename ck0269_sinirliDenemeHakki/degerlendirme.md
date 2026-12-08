@@ -1,4 +1,4 @@
-# Değerlendirme — ck0260
+# Değerlendirme — ck0269
 
 1. `for (int hak = 3; hak > 0; hak--)` satırındaki üç parçayı sırasıyla söyle — hangisi bir
    kere, hangisi her turun başında, hangisi her turun sonunda çalışır?

@@ -4,7 +4,7 @@
 
 // ck0810 — Başlangıç, adım ve bitiş hepsi klavyeden
 // NASIL: Yeni bir Console Application aç, aşağıdakini Main() içine yapıştır.
-// Ne öğreneceğiz: ck0370'teki adımlı artış (i += adim) ile ck0410'daki dinamik
+// Ne öğreneceğiz: ck0263'teki adımlı artış (i += adim) ile ck0266'daki dinamik
 //                  aralığı (kullanıcıdan sınır alma) birleştiriyoruz — üç değer de
 //                  (başlangıç, adım, bitiş) artık klavyeden.
 

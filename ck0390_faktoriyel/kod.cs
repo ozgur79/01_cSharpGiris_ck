@@ -5,7 +5,7 @@
 // ck0390 — Faktöriyel: çarpımsal biriktirici + i++
 // NASIL: Yeni bir Console Application aç, aşağıdakini Main() içine yapıştır.
 // Ne öğreneceğiz: ck0350'deki biriktirici toplama (+=) yapıyordu, burada çarpma (*) ile
-//                  "çarpımsal biriktirici" kuruluyor. i++ ilk kez burada — i = i + 1 ile
+//                  "çarpımsal biriktirici" kuruluyor. i++'yı ck0262'den hatırla — i = i + 1 ile
 //                  aynı anlama gelir, döngü sayacını 1 artırır.
 
 // --- KAVRAM ---

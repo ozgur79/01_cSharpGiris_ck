@@ -36,7 +36,16 @@ tablosu formatında) girecek.
 | ck0230_notOperatoru | `!` (NOT/DEĞİL) operatörü — bir koşulun sonucunu tersine çevirme | Console | operatör (`!`) — zincire yeni halka | Console | arsiv/05cSharpÇekirdekKodlar.txt (madde 3, 10 ifadelik script'ten sadece `!` işlendi, gerisi SEN YAP'a taşındı) | onaylandı |
 | ck0240_icIceIf | İç içe if (nested if) — dıştaki if false ise içteki hiç çalışmaz | Console | karar yapısı (iç içe if) — zincire yeni halka | Console | arsiv/05cSharpÇekirdekKodlar.txt (madde 4, kullanıcı adı/şifre gerçek isim yerine kurgusal `ogrenci`/`kalfa123` ile değiştirildi — gerçek isim/parola repo'ya girmez kuralı) | onaylandı |
 | ck0250_loginTekIf | Aynı iç içe if mantığının `&&` ile tek if'e indirgenmesi | Console | operatör (`&&`) pekiştirme, ck0240 ile denklik | Console | arsiv/05cSharpÇekirdekKodlar.txt (madde 5, aynı isim değişikliği + ck0240'la birebir denklik için koşul ck0240'daki 3 varyantlı hâliyle eşitlendi) | onaylandı |
-| ck0260_forDonguGiris | `for` döngüsüne giriş (sayaçlı azalan sayaç, `break` ile erken çıkış) — sınırlı deneme hakkı | Console | döngü (`for`, `break`) — zincirin yeni ANA halkası | Console | arsiv/06cSharpÇekirdekKodlar.txt (madde 1, isim değişikliği ck0240/250 ile aynı gerekçeyle) | onaylandı |
+| ck0260_forTekrarMerhaba | `for` döngüsüne giriş — "Merhaba"yı 5 kez yazdırmak, üç parça (başlangıç/koşul/adım), adım `i = i + 1` | Console | döngü (`for`) — zincirin yeni ANA halkası | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "for'u en basitten zorlaştır" isteği; arşiv parçası yok) | onaylandı |
+| ck0261_forAltAltaSayilar | Sayacın kendisini yazdırmak — 1'den 5'e alt alta | Console | döngü (sayacı kullanmak) pekiştirme | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "for'u en basitten zorlaştır" isteği; arşiv parçası yok) | onaylandı |
+| ck0262_forYanYanaSayilar | 1'den 10'a yan yana (`Write` + `" "`), `i++` kısaltması ilk kez | Console | döngü + `Console.Write`, operatör (`i++`) | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "for'u en basitten zorlaştır" isteği; arşiv parçası yok) | onaylandı |
+| ck0263_forAdimliArtis | `for` ile adım/artış belirleme (`i += 2`), aralık yazdırma | Console | operatör (`+=`) — `i = i + 2` kısaltması olarak ilk açıklama | Console | arsiv/08cSharpÇekirdekKodlar.txt (madde 3; 2026-12-08 ck0370'ten taşındı, Ne öğreneceğiz metni seriye bağlandı) | onaylandı |
+| ck0264_forGeriSayim | Geri sayım 10'dan 1'e — azalan sayaç `i--`, koşul `>=`, döngü sonrası satır | Console | döngü (azalan sayaç) | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "for'u en basitten zorlaştır" isteği; arşiv parçası yok) | onaylandı |
+| ck0265_forBirdenNe | 1'den N'e — bitiş klavyeden (koşulda değişken) | Console | döngü (dinamik bitiş) | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "for'u en basitten zorlaştır" isteği; arşiv parçası yok) | onaylandı |
+| ck0266_dinamikAralik | Kullanıcının verdiği iki sayı arasını `for` ile yazdırma — dinamik aralık | Console | döngü (`for`, dinamik sınır) pekiştirme | Console | arsiv/09cSharpÇekirdekKodlar.txt (madde 1, `ToInt16`→`ToInt32`; 2026-12-08 ck0410'dan taşındı, Ne öğreneceğiz ck0265'e bağlandı, değerlendirme 2. soru ck0264'e bağlandı) | onaylandı |
+| ck0267_forCarpimSatiri | Tek sayının çarpım tablosu — sayaç hesabın içinde (`sayi * i`) | Console | döngü (döngü içinde hesap) | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "for'u en basitten zorlaştır" isteği; arşiv parçası yok) | onaylandı |
+| ck0268_forIcindeIf | Döngü içinde if/else — şanslı sayıya gelince farklı yazmak | Console | döngü + karar yapısı | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "for'u en basitten zorlaştır" isteği; arşiv parçası yok) | onaylandı |
+| ck0269_sinirliDenemeHakki | Sınırlı deneme hakkı — `break` ile erken çıkış (azalan sayaçlı `for` içinde login) | Console | döngü (`break`) — yeni halka | Console | arsiv/06cSharpÇekirdekKodlar.txt (madde 1, isim değişikliği ck0240/250 ile aynı gerekçeyle; 2026-12-08 ck0260_forDonguGiris'ten taşındı, for girişi artık ck0260-0268 serisi) | onaylandı |
 | ck0270_tekCiftKontrolu | `%` (mod) ile tek/çift kontrolü | Console | operatör (`%`) — zincire yeni halka | Console | arsiv/06cSharpÇekirdekKodlar.txt (madde 2+3 birleştirildi, kullanıcıdan sorulan `bolen` kaldırılıp sabit 2 yapıldı — orijinalde herhangi bir bölen girilebildiği için "tektir/çifttir" sonucu genel olarak yanlış çıkabiliyordu; `kalan==1` yerine `kalan==0` kontrolü negatif sayılarda da doğru sonuç verir) | onaylandı |
 | ck0280_gecerliMenu | Çok seçenekli menüde önce geçerlilik kontrolü, sonra işlem — doğrulama sarmalayıcısı deseni | Console | karar yapısı (sarmalayıcı desen) pekiştirme | Console | arsiv/06cSharpÇekirdekKodlar.txt (madde 5, `ToInt16`→`ToInt32`) | onaylandı |
 | ck0290_sembolIleSecim | Sembol tabanlı seçim — `char` ile `+ - * /` karşılaştırma, hesap makinesi zincirinin doğal hâli | Console | veri tipi (`char`) + karar yapısı pekiştirme | Console | arsiv/06cSharpÇekirdekKodlar.txt (madde 6, geçersiz seçimde hata mesajı "1-4 arası rakam" yerine sembollere uyarlandı) | onaylandı |
@@ -47,11 +56,9 @@ tablosu formatında) girecek.
 | ck0340_bankaHesabi | Banka hesabı — sonsuz döngü, kalıcı `bakiye` durumu, yatır/çek, hiç `break` içermeyen ilk örnek | Console | döngü (kalıcı durum) — zincire yeni halka | Console | arsiv/07cSharpÇekirdekKodlar.txt (madde 3, `ToInt16`→`ToInt32`; "Durdur butonu" notu açıkça eklendi) | onaylandı |
 | ck0350_toplamBiriktirme | Toplam biriktirme (`+=`), 0 girilince çıkış — kırılgan (`Convert.ToInt32`, hatalı girdide çöker) | Console | döngü (biriktirici desen) — zincire yeni halka | Console | arsiv/08cSharpÇekirdekKodlar.txt (madde 1, `ToInt16`→`ToInt32`) | onaylandı |
 | ck0360_tryParseIleSaglam | Aynı program, `int.TryParse` (`out` parametresi) ile hatalı girdiye dayanıklı hâle getirme | Console | metot (`TryParse`, `out`) — ck0350'nin doğrudan devamı | Console | arsiv/08cSharpÇekirdekKodlar.txt (madde 2) | onaylandı |
-| ck0370_forAdimliArtis | `for` ile adım/artış belirleme (`i += 2`), aralık yazdırma | Console | operatör (`+=`) pekiştirme | Console | arsiv/08cSharpÇekirdekKodlar.txt (madde 3) | onaylandı |
 | ck0380_tekrarGirdiDeseni | Döngü içinde tekrar girdi isteme deseni (pozitif/negatif/sıfır, 0'da çıkış) | Console | döngü (tekrar-sor deseni) pekiştirme | Console | arsiv/08cSharpÇekirdekKodlar.txt (madde 4, `ToInt16`→`ToInt32`) | onaylandı |
-| ck0390_faktoriyel | Çarpımsal biriktirici (faktöriyel) + `i++` operatörü ilk kez | Console | operatör (`i++`) + döngü (çarpımsal biriktirici) pekiştirme | Console | arsiv/08cSharpÇekirdekKodlar.txt (madde 5, `ToInt16`→`ToInt32`; çıktı metni `"!= "` → `"! = "` düzeltildi, "!=" değil-eşittir gibi okunuyordu) | onaylandı |
+| ck0390_faktoriyel | Çarpımsal biriktirici (faktöriyel) + `i++` pekiştirme (ilk kez ck0262'de) | Console | operatör (`i++`) + döngü (çarpımsal biriktirici) pekiştirme | Console | arsiv/08cSharpÇekirdekKodlar.txt (madde 5, `ToInt16`→`ToInt32`; çıktı metni `"!= "` → `"! = "` düzeltildi, "!=" değil-eşittir gibi okunuyordu) | onaylandı |
 | ck0400_periyodikBicimlendirme | Döngü içinde periyodik biçimlendirme (`i%5==1` ile satır atlama) | Console | operatör (`%`) pekiştirme — ünite 03'ü bitirip ünite 04'e taşıyor | Console | arsiv/08cSharpÇekirdekKodlar.txt (madde 6) | onaylandı |
-| ck0410_dinamikAralik | Kullanıcının verdiği iki sayı arasını `for` ile yazdırma — dinamik aralık | Console | döngü (`for`, dinamik sınır) pekiştirme | Console | arsiv/09cSharpÇekirdekKodlar.txt (madde 1, `ToInt16`→`ToInt32`) | onaylandı |
 | ck0420_birdenXeToplam | 1'den X'e toplam — biriktirici + kullanıcı sınırı | Console | döngü (biriktirici) pekiştirme | Console | arsiv/09cSharpÇekirdekKodlar.txt (madde 2, `ToInt16`→`ToInt32`) | onaylandı |
 | ck0430_aralikCiftSayilar | Aralıkta çift sayılar + geçersiz girişte tekrar sorma — retry-on-invalid deseni | Console | döngü (iç içe `for`, tekrar-sor deseni) — zincire yeni halka | Console | arsiv/09cSharpÇekirdekKodlar.txt (madde 3, `ToInt16`→`ToInt32`) | onaylandı |
 | ck0440_aralikTekSayilar | Aralıkta tek sayılar + başlangıcı ayarlama tekniği (`s1++` çiftse) — ck0430'un varyantı | Console | döngü pekiştirme | Console | arsiv/09cSharpÇekirdekKodlar.txt (madde 4, `ToInt16`→`ToInt32`) | onaylandı |
@@ -79,7 +86,7 @@ cast pekiştirme (ck0790). Not: `(Tip)değer` (cast) yazımı ilk kez ck0650'de 
 dersinde) açık öğretildi — ck0790 artık bir pekiştirme, ilk tanıtım değil (üretim
 sırasında fark edilen bir sıralama iyileştirmesi, plan tablosunda "kapanış" olarak
 geçiyordu, hâlâ öyle ama "ilk tanıtım" değil). Kaynak: `arsiv/12cSharpÇekirdekKodlar.txt` (61 madde,
-`arsiv/TALIMAT-12-icin-ck.md`). Atlanan: madde [06] 48forKactanKacaKadarYazdir (ck0410 ile
+`arsiv/TALIMAT-12-icin-ck.md`). Atlanan: madde [06] 48forKactanKacaKadarYazdir (ck0266 ile
 birebir aynı konu, duplicate). İşlenmeyen: `İNCELE: 303karekökMetodunuÖğrencilerYazsın`
 (kaynak kod arşivde yok). **Blok 1/10 — desen ailesi devamı:**
 
@@ -241,8 +248,8 @@ bu kutuyu kullandı — `class Program` artık **emekli**. Sıradaki kutu `stati
 (3. ve son tur) bir sonraki yüksüz derste kullanılacak. ck0230 (`!`) ve ck0240 (iç içe if)
 kendi yeni fikirleri ağır olduğu için (zincire yeni halka) Merak Köşesi'ni atladı; rotasyon
 kaymadı. ck0250 (login && indirgeme, ck0240'ın doğrudan pekiştirme companion'ı, yüksüz) bu
-kutuyu kullandı — `static Main` da **emekli**. ck0260 (`for` döngüsü, zincirin yeni ANA
-halkası) ağır olduğu için Merak Köşesi'ni atladı. Sıradaki ve **son** kutu `Console.ReadKey`
+kutuyu kullandı — `static Main` da **emekli**. ck0260-ck0269 serisi (`for` döngüsü, zincirin yeni ANA
+halkası; 2026-12-08'de 10 derse açıldı) Merak Köşesi'ni içermiyor: ilk dersler yük freniyle atlar, sonrakilerde öğretilmemiş yapı yok; rotasyon kaymadı. Sıradaki ve **son** kutu `Console.ReadKey`
 (3. ve son tur) ck0270'te (`%` ile tek/çift, yüksüz) kullanıldı — `Console.ReadKey` de
 **emekli**. **Beş iskelet kutusunun hepsi artık emekli** — ünite 07'ye (`02_cSharpForm_ck`)
 kadar Merak Köşesi bu beş kutudan hiçbirini bir daha kullanmayacak; ck0280'den itibaren

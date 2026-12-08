@@ -5,7 +5,7 @@
 // ck0605 — for(;;) + break: sınırsız hakla sayı tahmin
 // NASIL: Yeni bir Console Application aç, aşağıdakini Main() içine yapıştır.
 // Ne öğreneceğiz: ck0575'te do-while ile SINIRLI hakla tahmin ediyorduk. Burada
-//                  ck0260'taki for(;;)+break ile SINIRSIZ hakla, sadece doğru
+//                  ck0350'deki for(;;)+break ile SINIRSIZ hakla, sadece doğru
 //                  bilinince duran bir tahmin oyunu kuruyoruz.
 
 // --- KAVRAM ---
