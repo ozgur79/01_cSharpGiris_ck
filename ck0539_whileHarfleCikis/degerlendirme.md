@@ -1,4 +1,4 @@
-# Değerlendirme — ck0535
+# Değerlendirme — ck0539
 
 1. Bu döngünün kaç kez çalışacağı programı yazarken belli mi?
    (Özgür için: hayır — for'daki gibi sabit bir sayaç yok, kullanıcı 'q' yazana kadar

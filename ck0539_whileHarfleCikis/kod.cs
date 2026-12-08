@@ -2,11 +2,13 @@
 // Bu kod, while döngüsüyle sayı sorar. Her sayı için pozitif, negatif ya da sıfır
 // olduğunu yazar. q girilince döngü biter ve "Programdan çıkıldı." yazar.
 
-// ck0535 — while döngüsüne giriş
+// ck0539 — while ile harfle çıkış: q yazana kadar
 // NASIL: Yeni bir Console Application aç, aşağıdakini Main() içine yapıştır.
-// Ne öğreneceğiz: ck0269'daki for döngüsü belli sayıda dönüyordu. while, şart doğru
-//                  olduğu SÜRECE döner — kaç tur süreceği baştan belli değil, kullanıcı
-//                  'q' yazana kadar devam eder.
+// Ne öğreneceğiz: ck0538'de kullanıcı doğru şifreyi girene kadar soruyorduk. Burada
+//                  aynı yapıyla bir sayı analizcisi kuruyoruz: kullanıcı 'q' yazana kadar
+//                  her girişi sayıya çevirip pozitif/negatif/sıfır diye inceliyoruz.
+//                  Girişin okunduğu satır iki yerde: döngüden önce (ilk sınama için) ve
+//                  gövdenin sonunda (bir sonraki sınama için).
 
 // --- KAVRAM ---
 int sayi;

@@ -80,7 +80,7 @@ için pay, faz talimatının kendi notu).
 
 **arsiv/12 bloğu başlıyor (2026-09-19, numara alanı ck0000-ck0999'a genişledikten sonra).**
 Dizi zinciri: desen pekiştirme (ck0500-0525) → Random'a giriş (ck0530) → while/do-while
-(ck0535-0580) → switch (ck0585-0600) → Random pekiştirme (ck0605-0620) → zamanlama
+(ck0531-0580) → switch (ck0585-0600) → Random pekiştirme (ck0605-0620) → zamanlama
 (ck0625-0645) → renk (ck0650-0655) → dizi (ck0660-0750) → fonksiyon (ck0755-0785) →
 cast pekiştirme (ck0790). Not: `(Tip)değer` (cast) yazımı ilk kez ck0650'de (renk
 dersinde) açık öğretildi — ck0790 artık bir pekiştirme, ilk tanıtım değil (üretim
@@ -100,7 +100,15 @@ birebir aynı konu, duplicate). İşlenmeyen: `İNCELE: 303karekökMetodunuÖğr
 **Blok 2/10 — Random'a giriş + while/do-while ailesi:**
 
 | ck0530_randomaGiris | `Random` ile rastgele sayı üretme (`new`, `.Next(min,max)`) — yeni ANA halka | Console | nesne kullanımı (`new`) girişi | Console | arsiv/12cSharpÇekirdekKodlar.txt (madde 52, `100rasgeleSayiTut`) | onaylandı |
-| ck0535_whileGiris | `while` döngüsüne giriş — 'q' harfiyle çıkış, belirsiz sayıda tekrar | Console | döngü (`while`) — yeni ANA halka | Console | arsiv/12cSharpÇekirdekKodlar.txt (madde 8, `160while01qYaBasanaKadar...`; `ToInt16`→`ToInt32`) | onaylandı |
+| ck0531_whileBirdenBese | `while`'a giriş — 1'den 5'e; for'un üç parçası dağılıyor (başlangıç önce, adım gövdede) | Console | döngü (`while`) — yeni ANA halka | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "while için de aynı merdiven" isteği; arşiv parçası yok) | onaylandı |
+| ck0532_whileIkiserYanYana | `while` ile ikişer artış (`i += 2`), yan yana | Console | döngü (`while`) pekiştirme | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "while için de aynı merdiven" isteği; arşiv parçası yok) | onaylandı |
+| ck0533_whileGeriSayim | `while` ile geri sayım (`i--`), döngü sonrası satır | Console | döngü (`while`, azalan sayaç) pekiştirme | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "while için de aynı merdiven" isteği; arşiv parçası yok) | onaylandı |
+| ck0534_whileArtirmaninYeri | Gövdede `i++`'nın yeri çıktıyı değiştirir; unutulursa sonsuz döngü | Console | döngü (`while`, adımın yeri) | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "while için de aynı merdiven" isteği; arşiv parçası yok) | onaylandı |
+| ck0535_whileBirdenNe | `while` ile 1'den N'e — sınır klavyeden | Console | döngü (`while`, dinamik sınır) pekiştirme | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "while için de aynı merdiven" isteği; arşiv parçası yok) | onaylandı |
+| ck0536_whileIkiyeKatla | 100'e ulaşana kadar ikiye katla — tur sayısı baştan belli değil | Console | döngü (`while`, belirsiz tekrar) | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "while için de aynı merdiven" isteği; arşiv parçası yok) | onaylandı |
+| ck0537_whileYuzuGecenToplam | Toplam 100'ü geçene kadar topla, kaç sayı gerektiğini say | Console | döngü (`while`, belirsiz tekrar + sayaç + biriktirici) | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "while için de aynı merdiven" isteği; arşiv parçası yok) | onaylandı |
+| ck0538_whileSifreSorma | Doğru şifre girilene kadar sor — `!=` ilk kez, boş başlangıç değeri | Console | operatör (`!=`) + döngü (`while`, kullanıcı kontrollü) | Console | ck tarafından yazıldı (2026-12-08, Özgür'ün "while için de aynı merdiven" isteği; arşiv parçası yok) | onaylandı |
+| ck0539_whileHarfleCikis | `while` ile harfle çıkış — 'q' yazılana kadar sayı analizi, girişin iki yerde okunması | Console | döngü (`while`, harf tabanlı çıkış) pekiştirme | Console | arsiv/12cSharpÇekirdekKodlar.txt (madde 8, `160while01qYaBasanaKadar...`; `ToInt16`→`ToInt32`; 2026-12-08 ck0535_whileGiris'ten taşındı, while girişi artık ck0531-0538 serisi) | onaylandı |
 | ck0540_doWhileGiris | `do-while`'a giriş — gövde önce çalışır, şart sonra kontrol edilir | Console | döngü (`do-while`) — yeni ANA halka | Console | arsiv/12cSharpÇekirdekKodlar.txt (madde 9, `168while100eKadarYazdir`; `++i` yerine `i++`+ayrı satır ile sadeleştirildi, prefix/postfix farkı henüz açılmadı) | onaylandı |
 | ck0545_whileKiraSabit | `while` ile kira hesabı (sabit değerler, yüzde artış) | Console | döngü (`while`) pekiştirme | Console | arsiv/12cSharpÇekirdekKodlar.txt (madde 10, `163whileKira`) | onaylandı |
 | ck0550_whileKiraKlavyeden | Aynı kira hesabı, kira ve zam klavyeden alınarak | Console | döngü (`while`) pekiştirme, ck0545'in devamı | Console | arsiv/12cSharpÇekirdekKodlar.txt (madde 11, `163verilerKlavyedenAlinsin`; `ToInt16`→`ToInt32`) | onaylandı |
@@ -171,7 +179,7 @@ birebir aynı konu, duplicate). İşlenmeyen: `İNCELE: 303karekökMetodunuÖğr
 
 **arsiv/13 bloğu başlıyor (2026-09-19).** 29 madde, kaynak `0001lunaveriTemizleTest`
 (arsiv/12'nin kaynağından ayrı). Atlanan 3 madde: [03] negatifPozitifSifir (kod "q"
-çıkışını hiç implemente etmemiş, zaten ck0535'te düzgün işlenmiş), [09] ssUcTekSayiTut
+çıkışını hiç implemente etmemiş, zaten ck0539'da düzgün işlenmiş), [09] ssUcTekSayiTut
 (ck0690'ın dizisiz/daha basit hâli, yeni bir şey katmıyor), [21] DecimalBinary_for
 ([17] ile aynı ters-sıra sorununu taşıyor, daha karmaşık, ek değer yok). 26 ders,
 ck0795-ck0920 (5'lik artış). Yeni ANA halkalar: `foreach`, `List<int>`,

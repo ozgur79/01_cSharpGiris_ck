@@ -7,4 +7,4 @@
 2. do-while yerine while kullanılsaydı ilk "Sayı girin" isteği için ekstra bir satır
    gerekir miydi?
    (Özgür için: evet — while önce şartı kontrol eder, sayi'nin bir ilk değeri olması
-   gerekirdi (ck0535'teki gibi döngü öncesi bir okuma satırı). do-while bunu gerektirmez.)
+   gerekirdi (ck0539'daki gibi döngü öncesi bir okuma satırı). do-while bunu gerektirmez.)
